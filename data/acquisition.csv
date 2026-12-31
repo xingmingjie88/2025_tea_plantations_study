@@ -1,0 +1,17 @@
+region,site,grid_site,ground_date,s2_acq,s1_acq,d_ground_s2_days,uav_date_assumed
+dali,dali1,dali1,2026-03-26,2026-03-26,2026-03-21,0,True
+dali,dali2,dali2,2026-03-26,2026-03-26,2026-03-21,0,True
+dali,dali3,dali3,2026-03-26,2026-03-26,2026-03-21,0,True
+honghe,honghe1,honghe1,2026-04-01,2026-03-31,2026-04-09,1,True
+lincang,lincang1,lincang1,2026-03-29,2026-03-26,2026-03-31,3,True
+puer,puer1,puer1,2026-01-15,2026-01-13,2026-01-15,2,True
+puer,puer2,puer2,2026-01-15,2026-01-23,2026-01-15,8,True
+puer,puer3,puer3,2026-01-19,2026-01-13,2026-01-18,6,True
+wenshan,wenshan1,wenshan12,2025-09-16,2025-09-21,2025-09-10,5,True
+wenshan,wenshan2,wenshan12,2025-09-16,2025-09-21,2025-09-10,5,True
+wenshan,wenshan3,wenshan3,2025-09-16,2025-09-21,2025-09-10,5,True
+xishuangbanna,xishuangbanna1,xishuangbanna1,2026-01-18,2026-01-13,2026-01-18,5,True
+xishuangbanna,xishuangbanna2,xishuangbanna2,2026-01-18,2026-01-13,2026-01-18,5,True
+xishuangbanna,xishuangbanna3,xishuangbanna3,2026-01-19,2026-01-23,2026-01-18,4,True
+yuxi,yuxi1,yuxi1,2025-08-15,2025-08-18,2025-08-12,3,True
+yuxi,yuxi2,yuxi2,2025-08-15,2025-08-18,2025-08-12,3,True
