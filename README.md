@@ -1,18 +1,19 @@
 # 2025 Tea Plantations Study | Yunnan, China
 
-Shared field observations and reproducible analyses for a series of studies in mountain tea plantations. The first release covers soil moisture estimation using ground measurements, UAV multispectral imagery and Sentinel-2. Other studies will be added separately.
+Shared field observations and reproducible analyses for a series of studies in mountain tea plantations. The repository includes the AWM study and the DG-WCM notebook release.
 
 ## Available now
 
 | Directory | Contents |
 | --- | --- |
+| [wcm](wcm/) | DG-WCM notebooks for Sentinel-1 and LiDAR retrievals. Derived inputs are distributed separately with the study. |
 | [data](data/) | Shared soil moisture profiles, field quality checks and acquisition dates |
 | [Integration/code](Integration/code/exp_11.ipynb) | AWM analysis, public edition of V11, including the scale-wise error decomposition |
 | [Integration/data](Integration/data/) | Paired spectral features and archived predictions for consistency checks |
 
-This release starts from audited observations and extracted features. It does not contain the original field workbooks, exact geographic coordinates, point clouds, raw imagery, third-party basemaps, or the scripts for other studies. Region and site identifiers, dates, and local grid indices are retained for grouped validation. The repository name refers to the study, not a restriction to observations from one calendar year.
+The AWM release starts from audited observations and extracted features. It does not contain the original field workbooks, exact geographic coordinates, point clouds, raw imagery, or third-party basemaps. Region and site identifiers, dates, and local grid indices are retained for grouped validation. The repository name refers to the study, not a restriction to observations from one calendar year.
 
-## Reproduce the analysis
+## Reproduce the AWM analysis
 
 Use Python 3.11 in a clean environment. From the repository root run
 
@@ -43,3 +44,5 @@ For the seven-region holdout, the expected RMSE for sampled plot means at 0–10
 ## 中文说明
 
 首批发布云南茶园共享水分数据与 AWM 协同估算研究的 V11 分析代码。安装依赖后从头运行笔记本，即可复算地区留出、日期分组、储水量、采样敏感性和跨尺度误差。后续论文将使用独立目录，共用数据统一保留在 data 下。
+
+DG-WCM 的复现代码在 [wcm](wcm/) 目录。运行时需要本研究配套补充材料中的派生输入，仓库中的共享土壤剖面不足以独立运行该模型。
